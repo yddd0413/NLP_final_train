@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.DS_Store
+Thumbs.db
+
+.streamlit/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local IDE files
+.vscode/
+.idea/
+
+# Large training artifacts
+models/macbert_cb/checkpoint-*/
+models/macbert_cb/optimizer.pt
+models/macbert_cb/scaler.pt
+models/macbert_cb/scheduler.pt
+models/macbert_cb/rng_state.pth
+models/macbert_cb/trainer_state.json
+models/macbert_cb/training_args.bin
+models/macbert_cb/model.safetensors
+
+# Logs and temp files
+*.log
+*.tmp

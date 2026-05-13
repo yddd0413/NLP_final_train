@@ -1,0 +1,99 @@
+{
+    "best_params": {
+        "max_depth": 5,
+        "n_estimators": 50
+    },
+    "test_metrics": {
+        "accuracy": 0.7927558516999829,
+        "macro_f1": 0.7186413762003692
+    },
+    "tuning_history": [
+        {
+            "n_estimators": 10,
+            "max_depth": 2,
+            "mean_test_score": 0.8174905128816613
+        },
+        {
+            "n_estimators": 50,
+            "max_depth": 2,
+            "mean_test_score": 0.6894486257086596
+        },
+        {
+            "n_estimators": 100,
+            "max_depth": 2,
+            "mean_test_score": 0.8148735973792519
+        },
+        {
+            "n_estimators": 200,
+            "max_depth": 2,
+            "mean_test_score": 0.7875629764801534
+        },
+        {
+            "n_estimators": 10,
+            "max_depth": 5,
+            "mean_test_score": 0.8155991457806672
+        },
+        {
+            "n_estimators": 50,
+            "max_depth": 5,
+            "mean_test_score": 0.8186664915142806
+        },
+        {
+            "n_estimators": 100,
+            "max_depth": 5,
+            "mean_test_score": 0.8185818098194694
+        },
+        {
+            "n_estimators": 200,
+            "max_depth": 5,
+            "mean_test_score": 0.8179889244116776
+        },
+        {
+            "n_estimators": 10,
+            "max_depth": 10,
+            "mean_test_score": 0.8135193789719192
+        },
+        {
+            "n_estimators": 50,
+            "max_depth": 10,
+            "mean_test_score": 0.8140706384994686
+        },
+        {
+            "n_estimators": 100,
+            "max_depth": 10,
+            "mean_test_score": 0.813606152209304
+        },
+        {
+            "n_estimators": 200,
+            "max_depth": 10,
+            "mean_test_score": 0.8139589929707788
+        },
+        {
+            "n_estimators": 10,
+            "max_depth": "None",
+            "mean_test_score": 0.7702464210423802
+        },
+        {
+            "n_estimators": 50,
+            "max_depth": "None",
+            "mean_test_score": 0.7736288913575257
+        },
+        {
+            "n_estimators": 100,
+            "max_depth": "None",
+            "mean_test_score": 0.7742575578187724
+        },
+        {
+            "n_estimators": 200,
+            "max_depth": "None",
+            "mean_test_score": 0.773237409749156
+        }
+    ],
+    "feature_importances": [
+        0.9652192796060116,
+        0.029800384450528242,
+        0.0,
+        0.0027447191816806034,
+        0.0022356167617794687
+    ]
+}
